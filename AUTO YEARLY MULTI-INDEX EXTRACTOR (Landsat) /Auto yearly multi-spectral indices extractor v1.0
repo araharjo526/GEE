@@ -262,7 +262,7 @@ function exportResults(results, name, folder) {
 var panel = ui.Panel({ style: { width: '380px' } });
 panel.add(ui.Label('🔥 Multi-Index Extractor v6.1 — ALL INDICES'));
 panel.add(ui.Label('Landsat 8 (2013–2025) | L5/L7 (1987–2012)'));
-panel.add(ui.Label('68 indices extracted per plot per year'));
+panel.add(ui.Label('64 indices extracted per plot per year'));
 
 // Asset selector
 var parent = 'projects/ee-xxxx/assets/';
